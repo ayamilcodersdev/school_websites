@@ -48,3 +48,7 @@ The [school’s published YouTube channel](https://www.youtube.com/@IdealIslamic
 
 Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
 
+
+### Logo verification
+
+The [school’s public YouTube presence](https://www.youtube.com/@IdealIslamicSchoolSDK) was checked when reviewing branding. No public license authorizing reproduction of an authentic institutional logo was confirmed. The header therefore uses a plain school name and an original decorative glyph, not an official logo.
