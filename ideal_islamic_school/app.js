@@ -56,11 +56,13 @@ if (menu && nav) {
 if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
   document.documentElement.classList.add('js-motion');
   const targets = document.querySelectorAll('.band .stage-copy, .band .stage-visual');
+  const initiallyVisible = new WeakSet();
+  targets.forEach(el => { const r = el.getBoundingClientRect(); if (r.top < window.innerHeight && r.bottom > 0) initiallyVisible.add(el); });
   const observer = new IntersectionObserver(entries => {
     for (const entry of entries) {
       if (!entry.isIntersecting) continue;
       const el = entry.target;
-      if (el.getBoundingClientRect().top > window.innerHeight * .92) {
+      if (!initiallyVisible.has(el)) {
         el.classList.add('reveal-item');
         requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add('is-visible')));
       }
