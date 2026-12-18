@@ -1,13 +1,19 @@
 # School Website Concepts · Ayamil Coders
 
+**[▶ Open the live Schools gallery](https://516hackers.github.io/school_websites/)**
+
 **An independent static website portfolio for local schools.**
 
 > [!IMPORTANT]
 > Concepts are not operated or endorsed by the named institutions. They neither take applications nor collect student information.
 
-| Concept | Location | Documentation |
-| :-- | :-- | :-- |
-| Ideal Islamic School | Sadiqabad, Punjab | [Source notes and page map](ideal_islamic_school/README.md) |
+## Live demo previews
+
+| Concept | Location | Live preview | Documentation |
+| :-- | :-- | :-- | :-- |
+| Ideal Islamic School | Sadiqabad, Punjab | [Preview Ideal Islamic School](https://516hackers.github.io/school_websites/ideal_islamic_school/) | [Source notes and page map](ideal_islamic_school/README.md) |
+
+[Open the main website portfolio](https://516hackers.github.io/website_portfolio/)
 
 ## Run locally
 
