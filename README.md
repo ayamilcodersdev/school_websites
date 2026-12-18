@@ -1,2 +1,27 @@
-# school_websites
-Independent school website design concepts researched in Sadiqabad. Explore accessible, responsive static demos and source notes; not affiliated with the featured schools.
+# School Website Concepts · Ayamil Coders
+
+**An independent static website portfolio for local schools.**
+
+> [!IMPORTANT]
+> Concepts are not operated or endorsed by the named institutions. They neither take applications nor collect student information.
+
+| Concept | Location | Documentation |
+| :-- | :-- | :-- |
+| Ideal Islamic School | Sadiqabad, Punjab | [Source notes and page map](ideal_islamic_school/README.md) |
+
+## Run locally
+
+1. Clone or download this repository.
+2. From the repository root, run `python3 -m http.server 8000`.
+3. Open `http://localhost:8000/` and choose a concept.
+4. Test at phone and desktop widths and navigate by keyboard. JavaScript is optional for reading pages, and enhances the mobile menu when available.
+
+## Footprint
+
+- No build pipeline, service keys, analytics or runtime dependencies.
+- `index.html` is the category landing page. The full demo lives at `ideal_islamic_school/`.
+- Sources and unsupported claims are documented with each individual concept. The project does not reuse student imagery or school logos.
+
+**Topics:** sadiqabad · school-website · education · static-site · responsive-design · vanilla-javascript
+
+Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
