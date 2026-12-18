@@ -31,3 +31,7 @@
 **Topics:** sadiqabad · school-website · education · static-site · responsive-design · vanilla-javascript
 
 Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/923127592672).
+
+## Rebuilding the stylesheet
+
+Run `npm ci`, then `npm run build:css` from the repository root. Tailwind CSS and its CLI are pinned to **4.1.18**. The input is `ideal_islamic_school/src/tailwind.css`; the compiled, minified `ideal_islamic_school/style.css` is committed for static hosting. Published pages do not need Node, a CDN, or a runtime CSS compiler.

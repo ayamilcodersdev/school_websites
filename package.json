@@ -1,0 +1,1 @@
+{"name":"school-website-concepts","version":"1.0.0","private":true,"scripts":{"build:css":"tailwindcss -i ./ideal_islamic_school/src/tailwind.css -o ./ideal_islamic_school/style.css --minify"},"devDependencies":{"@tailwindcss/cli":"4.1.18","tailwindcss":"4.1.18"}}
