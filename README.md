@@ -35,3 +35,7 @@ Developed by [Ayamil](https://ayamilcoders.com/) [Coders](https://wa.me/92312759
 ## Rebuilding the stylesheet
 
 Run `npm ci`, then `npm run build:css` from the repository root. Tailwind CSS and its CLI are pinned to **4.1.18**. The input is `ideal_islamic_school/src/tailwind.css`; the compiled, minified `ideal_islamic_school/style.css` is committed for static hosting. Published pages do not need Node, a CDN, or a runtime CSS compiler.
+
+## Bismillah Higher Secondary School
+
+[Open the concept](https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/). Seven pages cover the campus listing, learning questions, admissions preparation, visits, family FAQs and sources. See the [source notes](bismillah_higher_secondary_school/sources.html). An independent guide, not a school website, and it does not accept applications.
