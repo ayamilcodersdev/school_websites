@@ -39,3 +39,7 @@ Run `npm ci`, then `npm run build:css` from the repository root. Tailwind CSS an
 ## Bismillah Higher Secondary School
 
 [Open the concept](https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/). Seven pages cover the campus listing, learning questions, admissions preparation, visits, family FAQs and sources. See the [source notes](bismillah_higher_secondary_school/sources.html). An independent guide, not a school website, and it does not accept applications.
+
+## GPS Old Sadiqabad
+
+[Open the live preview ↗](https://ayamilcodersdev.github.io/school_websites/gps_old_sadiqabad/) · [Project guide](gps_old_sadiqabad/README.md). A seven-page, evidence-led guide to the government primary school record and questions families can take to official channels.
