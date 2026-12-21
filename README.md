@@ -12,6 +12,7 @@
 | Concept | Location | Live preview | Documentation |
 | :-- | :-- | :-- | :-- |
 | Ideal Islamic School | Sadiqabad, Punjab | [Preview Ideal Islamic School](https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/) | [Source notes and page map](ideal_islamic_school/README.md) |
+| Paramount Grammar High School | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/paramount_grammar_high_school/) | [Project guide](paramount_grammar_high_school/README.md) |
 
 [Open the main website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)
 
