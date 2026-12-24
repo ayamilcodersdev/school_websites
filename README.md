@@ -15,6 +15,7 @@
 | Paramount Grammar High School | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/paramount_grammar_high_school/) | [Project guide](paramount_grammar_high_school/README.md) |
 | GPS Public Colony | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gps_public_colony/) | [Project guide](gps_public_colony/README.md) |
 | GPS MC Town Sadiqabad | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gps_mc_town_sadiqabad/) | [Project guide](gps_mc_town_sadiqabad/README.md) |
+| GGPS Sadiq Abad Deh | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/) | [Project guide](ggps_sadiq_abad_deh/README.md) |
 
 [Open the main website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)
 
