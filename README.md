@@ -18,6 +18,7 @@
 | GGPS Sadiq Abad Deh | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/) | [Project guide](ggps_sadiq_abad_deh/README.md) |
 | GPS Ghafoor A Sadiqabad No.2 | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gps_ghafoor_a_sadiqabad_no2/) | [Project guide](gps_ghafoor_a_sadiqabad_no2/README.md) |
 | GGPS 136/P Faiz Colony | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/ggps_136_p_faiz_colony/) | [Project guide](ggps_136_p_faiz_colony/README.md) |
+| GGHS Ahmad Pur Lamma | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gghs_ahmad_pur_lamma/) | [Project guide](gghs_ahmad_pur_lamma/README.md) |
 
 [Open the main website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)
 
