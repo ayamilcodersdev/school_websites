@@ -21,6 +21,7 @@
 | GGHS Ahmad Pur Lamma | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gghs_ahmad_pur_lamma/) | [Project guide](gghs_ahmad_pur_lamma/README.md) |
 | GHS Rafiq Ahmad Pur Lama | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/ghs_rafiq_ahmad_pur_lama/) | [Project guide](ghs_rafiq_ahmad_pur_lama/README.md) |
 | GGHS MC Sadiq Abad · Study Rhythm | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gghs_mc_sadiq_abad/) | [Project guide](gghs_mc_sadiq_abad/README.md) |
+| GPS Abid Colony · Number Garden | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gps_abid_colony/) | [Project guide](gps_abid_colony/README.md) |
 
 [Open the main website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)
 
