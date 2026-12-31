@@ -1,0 +1,92 @@
+{
+  "repository": "school_websites",
+  "category": "Schools",
+  "count": 14,
+  "gallery": "https://ayamilcodersdev.github.io/school_websites/",
+  "projects": [
+    {
+      "name": "Ideal Islamic School",
+      "folder": "ideal_islamic_school",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/ideal_islamic_school/",
+      "description": "Explore school life, public events and Hifz studies, then find out how to make an enquiry."
+    },
+    {
+      "name": "Bismillah Higher Secondary School",
+      "folder": "bismillah_higher_secondary_school",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/bismillah_higher_secondary_school/",
+      "description": "Families can check the school location and prepare for a visit."
+    },
+    {
+      "name": "GPS Old Sadiqabad",
+      "folder": "gps_old_sadiqabad",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_old_sadiqabad/",
+      "description": "An introduction for families pairs a guide to the school with its public record in Punjab."
+    },
+    {
+      "name": "Paramount Grammar High School",
+      "folder": "paramount_grammar_high_school",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/paramount_grammar_high_school/",
+      "description": "A school field guide with source notes and family visit questions."
+    },
+    {
+      "name": "GPS Public Colony",
+      "folder": "gps_public_colony",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_public_colony/",
+      "description": "An evidence-led family notebook and primary-school visitor guide."
+    },
+    {
+      "name": "GPS MC Town Sadiqabad",
+      "folder": "gps_mc_town_sadiqabad",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_mc_town_sadiqabad/",
+      "description": "A primary-school reading room with family preparation guides and verified public education records."
+    },
+    {
+      "name": "GGPS Sadiq Abad Deh",
+      "folder": "ggps_sadiq_abad_deh",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_sadiq_abad_deh/",
+      "description": "Common Thread: an independent primary-school record and family enquiry guide."
+    },
+    {
+      "name": "GPS Ghafoor A Sadiqabad No.2",
+      "folder": "gps_ghafoor_a_sadiqabad_no2",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_ghafoor_a_sadiqabad_no2/",
+      "description": "First Pages: an independent primary-school record and family learning and enquiry guide with original paper-fold illustrations."
+    },
+    {
+      "name": "GGPS 136/P Faiz Colony",
+      "folder": "ggps_136_p_faiz_colony",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/ggps_136_p_faiz_colony/",
+      "description": "Margin Notes: an independent primary-school record and family learning notebook with original editorial illustrations."
+    },
+    {
+      "name": "GGHS Ahmad Pur Lamma",
+      "folder": "gghs_ahmad_pur_lamma",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_ahmad_pur_lamma/",
+      "description": "Next Chapter: an independent high-school record, bilingual family enquiry and study-planning guide."
+    },
+    {
+      "name": "GHS Rafiq Ahmad Pur Lama",
+      "folder": "ghs_rafiq_ahmad_pur_lama",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_rafiq_ahmad_pur_lama/",
+      "description": "Study Atlas: an independent high-school record, bilingual term and revision planner and family enquiry guide."
+    },
+    {
+      "name": "GGHS MC Sadiq Abad",
+      "folder": "gghs_mc_sadiq_abad",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gghs_mc_sadiq_abad/",
+      "description": "Study Rhythm: seven editorial school-record and learning guides, with a private bilingual weekly study planner."
+    },
+    {
+      "name": "GPS Abid Colony",
+      "folder": "gps_abid_colony",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_abid_colony/",
+      "description": "Number Garden: an independent seven-page arithmetic fieldbook and interactive grouping workbench."
+    },
+    {
+      "name": "GHS Chak No 119-P",
+      "folder": "ghs_chak_no_119_p",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_chak_no_119_p/",
+      "description": "Field Notes: an independent high-school record and science evidence-literacy learning guide with an interactive data desk."
+    }
+  ]
+}
