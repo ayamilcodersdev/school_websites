@@ -1,7 +1,7 @@
 {
   "repository": "school_websites",
   "category": "Schools",
-  "count": 14,
+  "count": 15,
   "gallery": "https://ayamilcodersdev.github.io/school_websites/",
   "projects": [
     {
@@ -87,6 +87,12 @@
       "folder": "ghs_chak_no_119_p",
       "preview": "https://ayamilcodersdev.github.io/school_websites/ghs_chak_no_119_p/",
       "description": "Field Notes: an independent high-school record and science evidence-literacy learning guide with an interactive data desk."
+    },
+    {
+      "name": "GPS Chak No 210 P",
+      "folder": "gps_chak_no_210_p",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_chak_no_210_p/",
+      "description": "Paper Trail: an independent seven-page primary-school record and early-reading fieldbook with a private, interactive story-ordering desk."
     }
   ]
 }

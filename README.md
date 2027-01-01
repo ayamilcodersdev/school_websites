@@ -25,6 +25,8 @@
 
 | GHS Chak No 119-P · Field Notes | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/ghs_chak_no_119_p/) | [Project guide](ghs_chak_no_119_p/README.md) |
 
+| GPS Chak No 210 P · Paper Trail | Sadiqabad, Punjab | [Open live website](https://ayamilcodersdev.github.io/school_websites/gps_chak_no_210_p/) | [Project guide](gps_chak_no_210_p/README.md) |
+
 [Open the main website portfolio](https://ayamilcodersdev.github.io/website_portfolio/)
 
 ## Run locally
