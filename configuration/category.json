@@ -1,7 +1,7 @@
 {
   "repository": "school_websites",
   "category": "Schools",
-  "count": 15,
+  "count": 16,
   "gallery": "https://ayamilcodersdev.github.io/school_websites/",
   "projects": [
     {
@@ -93,6 +93,12 @@
       "folder": "gps_chak_no_210_p",
       "preview": "https://ayamilcodersdev.github.io/school_websites/gps_chak_no_210_p/",
       "description": "Paper Trail: an independent seven-page primary-school record and early-reading fieldbook with a private, interactive story-ordering desk."
+    },
+    {
+      "name": "GPS Chak 149/P",
+      "folder": "gps_chak_149_p",
+      "preview": "https://ayamilcodersdev.github.io/school_websites/gps_chak_149_p/",
+      "description": "Shape Almanac: an independent seven-page primary-school record and geometry fieldbook with a private, accessible pattern workshop."
     }
   ]
 }
